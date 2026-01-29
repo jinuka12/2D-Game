@@ -1,0 +1,27 @@
+.background {
+    background-image: url("background.png");
+    background-size: 87% ;
+}
+
+.time{
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Arial';
+    margin-left: 670px;
+    margin-top: 50px;
+    position: absolute;
+}
+.knight{
+    height: 220px;
+    margin-top: 460px;
+    margin-left: 80px;
+    position: absolute;
+}
+.zombie{
+    height: 220px;
+    position: absolute;
+    margin-top: 450px;
+    margin-left: 1200px;
+    transform: scaleX(-1);
+}
